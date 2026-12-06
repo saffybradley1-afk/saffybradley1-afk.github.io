@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.saffybradley1_afk.twa",
+        "sha256_cert_fingerprints": ["20:8A:FF:1A:BA:23:A7:F5:A1:30:9C:05:CC:2F:6C:9C:DB:6B:5A:8D:BE:B4:3A:BF:6B:42:A4:A9:79:48:9F:97"]
+      }
+    }]
